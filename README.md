@@ -6,7 +6,8 @@ Web principal en GitHub Pages: [https://gomezparawallapop-cpu.github.io/](https:
 
 ## Guías sectoriales publicadas
 
-- **Zapaterías y tiendas de calzado:** [Guía TPV para zapaterías en Windows (tallas EU, etiquetas y devoluciones)](https://gomezparawallapop-cpu.github.io/tpv-zapaterias-tallas-etiquetas-windows/) · [Anexo de etiquetado, cambios de talla y cierres](https://gomezparawallapop-cpu.github.io/tpv-zapaterias-tallas-etiquetas-windows/etiquetas-cambios-y-devoluciones.html) · [Página oficial del sector](https://www.carrito5.com/tpv-zapateria.html)
+- **Zapaterías y tiendas de calzado:** [Guía TPV para zapaterías en Windows](https://gomezparawallapop-cpu.github.io/tpv-zapaterias-tallas-etiquetas-windows/) · [Etiquetas, cambios y devoluciones](https://gomezparawallapop-cpu.github.io/tpv-zapaterias-tallas-etiquetas-windows/etiquetas-cambios-y-devoluciones.html) · [Página oficial del sector](https://www.carrito5.com/tpv-zapateria.html)
+- **Papelerías y librerías:** [Guía TPV para papelerías y librerías en Windows](https://gomezparawallapop-cpu.github.io/tpv-papeleria-libreria-ean13-windows/) · [Reservas de libros y campaña escolar](https://gomezparawallapop-cpu.github.io/tpv-papeleria-libreria-ean13-windows/reservas-libros-y-material-escolar.html) · [Página oficial del sector](https://www.carrito5.com/tpv-papeleria.html)
 
 ## Condiciones reales de licencia y normativa (RD 1007/2023)
 
