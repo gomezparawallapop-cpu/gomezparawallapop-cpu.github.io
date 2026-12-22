@@ -1,0 +1,15 @@
+# Guías TPV Local en Windows por Sector y VeriFactu
+
+Portal índice de documentación técnica y operativa para comercios minoristas en España que gestionan su mostrador, inventario y facturación en local sobre Windows con [Carrito5](https://www.carrito5.com/sectores-y-negocios.html).
+
+Web principal en GitHub Pages: [https://gomezparawallapop-cpu.github.io/](https://gomezparawallapop-cpu.github.io/)
+
+## Guías sectoriales publicadas
+
+- **Zapaterías y tiendas de calzado:** [Guía TPV para zapaterías en Windows (tallas EU, etiquetas y devoluciones)](https://gomezparawallapop-cpu.github.io/tpv-zapaterias-tallas-etiquetas-windows/) · [Anexo de etiquetado, cambios de talla y cierres](https://gomezparawallapop-cpu.github.io/tpv-zapaterias-tallas-etiquetas-windows/etiquetas-cambios-y-devoluciones.html) · [Página oficial del sector](https://www.carrito5.com/tpv-zapateria.html)
+
+## Condiciones reales de licencia y normativa (RD 1007/2023)
+
+- **Plan Inicio gratis:** hasta 50 facturas al mes, con artículos, clientes y proveedores ilimitados en Windows local.
+- **Licencia perpetua:** 333 EUR en pago único (sin cuotas obligatorias); alternativa opcional en la nube con Cuanube por 99,99 EUR/mes.
+- **Plazos vigentes VeriFactu:** 1 de enero de 2027 para sociedades y 1 de julio de 2027 para autónomos.
