@@ -11,6 +11,7 @@ Web principal en GitHub Pages: [https://gomezparawallapop-cpu.github.io/](https:
 - **Lencerías, corseterías y mercerías:** [Guía TPV para lencería y mercería en Windows](https://gomezparawallapop-cpu.github.io/tpv-lenceria-merceria-corseteria-windows/) · [Página oficial del sector](https://www.carrito5.com/tpv-lenceria-merceria-interiores.html)
 - **Jugueterías y tiendas de regalos:** [Guía TPV para jugueterías y regalos en Windows](https://gomezparawallapop-cpu.github.io/tpv-jugueteria-regalos-ticket-windows/) · [Página oficial del sector](https://www.carrito5.com/tpv-jugueteria-regalos.html)
 - **Floristerías y viveros:** [Guía TPV para floristerías y viveros en Windows](https://gomezparawallapop-cpu.github.io/tpv-floristeria-vivero-ramos-windows/) · [Página oficial del sector](https://www.carrito5.com/tpv-floristeria.html)
+- **Lavanderías y tintorerías:** [Guía TPV para lavanderías y tintorerías en Windows](https://gomezparawallapop-cpu.github.io/tpv-lavanderia-tintoreria-resguardos-windows/) · [Página oficial del sector](https://www.carrito5.com/tpv-lavanderia-tintoreria.html)
 
 ## Condiciones reales de licencia y normativa (RD 1007/2023)
 
